@@ -1,0 +1,4 @@
+/dist-releases/
+.arena-assets-tmp-*/
+.arena-assets-build.lock
+*.tmp
