@@ -106,19 +106,6 @@
         "secondaryAccent": "#4ECCFF",
         "border": "#0B0C10"
       }
-    },
-    {
-      "id": "branding",
-      "title": "悬浮猫品牌室",
-      "subject": "频道原创视觉",
-      "heroAssetId": "floating-cat",
-      "assetCount": 1,
-      "palette": {
-        "bg": "#0D0F14",
-        "surface": "#151821",
-        "accent": "#F4F1EA",
-        "border": "rgba(244, 241, 234, 0.20)"
-      }
     }
   ],
   "characters": [
@@ -4640,78 +4627,6 @@
           "releaseUrl": "https://github.com/StuGRua/ai-game-arena-assets/releases/tag/v1.0.0",
           "archiveFilename": "tga-2026-meme-v1-13png.zip",
           "downloadUrl": "https://github.com/StuGRua/ai-game-arena-assets/releases/download/v1.0.0/tga-2026-meme-v1-13png.zip"
-        }
-      ]
-    },
-    {
-      "id": "floating-cat",
-      "label": "悬浮猫标志",
-      "universeId": "branding",
-      "kind": "branding",
-      "transparent": true,
-      "width": 512,
-      "height": 512,
-      "rights": {
-        "status": "cc-by-nc-sa-4.0",
-        "scope": "本项目创作或改编部分",
-        "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/4.0/"
-      },
-      "originals": [
-        {
-          "filename": "floating-cat-white-512.png",
-          "bytes": 25586,
-          "sha256": "d5ce7f7377297e4e25fffe054697e9d9e4036ef876d2bb45f64ad4af689807d2",
-          "member": "floating-cat-white-512.png",
-          "format": "PNG",
-          "width": 512,
-          "height": 512,
-          "mode": "RGBA",
-          "repository": "StuGRua/ai-game-arena-assets",
-          "tag": "v1.0.0",
-          "releaseUrl": "https://github.com/StuGRua/ai-game-arena-assets/releases/tag/v1.0.0",
-          "archiveFilename": "floating-cat-branding-v1.zip",
-          "downloadUrl": "https://github.com/StuGRua/ai-game-arena-assets/releases/download/v1.0.0/floating-cat-branding-v1.zip"
-        },
-        {
-          "filename": "floating-cat-ink-512.png",
-          "bytes": 47025,
-          "sha256": "d2af971989a4bf7bcaaf48d90bc068945516520a70fd5126a0ba14a98f1d164c",
-          "member": "floating-cat-ink-512.png",
-          "format": "PNG",
-          "width": 512,
-          "height": 512,
-          "mode": "RGBA",
-          "repository": "StuGRua/ai-game-arena-assets",
-          "tag": "v1.0.0",
-          "releaseUrl": "https://github.com/StuGRua/ai-game-arena-assets/releases/tag/v1.0.0",
-          "archiveFilename": "floating-cat-branding-v1.zip",
-          "downloadUrl": "https://github.com/StuGRua/ai-game-arena-assets/releases/download/v1.0.0/floating-cat-branding-v1.zip"
-        },
-        {
-          "filename": "floating-cat-white.svg",
-          "bytes": 364,
-          "sha256": "854464c6eac9ac98efd7e13c2167ca9a0de17110707bd133a5e22c9ccaccb00b",
-          "member": "floating-cat-white.svg",
-          "format": "SVG",
-          "viewBox": "0 0 96 96",
-          "repository": "StuGRua/ai-game-arena-assets",
-          "tag": "v1.0.0",
-          "releaseUrl": "https://github.com/StuGRua/ai-game-arena-assets/releases/tag/v1.0.0",
-          "archiveFilename": "floating-cat-branding-v1.zip",
-          "downloadUrl": "https://github.com/StuGRua/ai-game-arena-assets/releases/download/v1.0.0/floating-cat-branding-v1.zip"
-        },
-        {
-          "filename": "floating-cat-ink.svg",
-          "bytes": 364,
-          "sha256": "4da6a9e546fdf6e00c1effa1cf4bec6a218f9a5e9c4532f08f55b82069ecea55",
-          "member": "floating-cat-ink.svg",
-          "format": "SVG",
-          "viewBox": "0 0 96 96",
-          "repository": "StuGRua/ai-game-arena-assets",
-          "tag": "v1.0.0",
-          "releaseUrl": "https://github.com/StuGRua/ai-game-arena-assets/releases/tag/v1.0.0",
-          "archiveFilename": "floating-cat-branding-v1.zip",
-          "downloadUrl": "https://github.com/StuGRua/ai-game-arena-assets/releases/download/v1.0.0/floating-cat-branding-v1.zip"
         }
       ]
     }
