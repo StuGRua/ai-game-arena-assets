@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "catalogVersion": "1.0.0",
+  "catalogVersion": "1.1.0",
   "episodes": [
     {
       "id": "lorde",
@@ -106,6 +106,20 @@
         "secondaryAccent": "#4ECCFF",
         "border": "#0B0C10"
       }
+    },
+    {
+      "id": "astra",
+      "title": "Astra 主持人展厅",
+      "subject": "GPT-6.3 Astra",
+      "heroAssetId": "astra-arena-neutral",
+      "assetCount": 6,
+      "palette": {
+        "bg": "#061220",
+        "surface": "#101c2d",
+        "accent": "#66e8ff",
+        "border": "#63d6ef55",
+        "glow": "#1ecdf732"
+      }
     }
   ],
   "characters": [
@@ -118,7 +132,8 @@
       "universes": [
         "bs2",
         "ninah",
-        "tga2026"
+        "tga2026",
+        "astra"
       ]
     },
     {
@@ -4627,6 +4642,192 @@
           "releaseUrl": "https://github.com/StuGRua/ai-game-arena-assets/releases/tag/v1.0.0",
           "archiveFilename": "tga-2026-meme-v1-13png.zip",
           "downloadUrl": "https://github.com/StuGRua/ai-game-arena-assets/releases/download/v1.0.0/tga-2026-meme-v1-13png.zip"
+        }
+      ]
+    },
+    {
+      "id": "astra-arena-neutral",
+      "label": "Astra · 自然",
+      "universeId": "astra",
+      "characterId": "gpt",
+      "kind": "expressions",
+      "variant": "neutral",
+      "transparent": true,
+      "width": 864,
+      "height": 1152,
+      "rights": {
+        "status": "cc-by-nc-sa-4.0",
+        "scope": "本项目创作或改编部分",
+        "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/4.0/"
+      },
+      "originals": [
+        {
+          "filename": "astra_arena_neutral.png",
+          "bytes": 1461526,
+          "sha256": "73ab6f05684844354ef7ebf72d83fdb83c14dc245e9533f5aaa1d531387e4cb2",
+          "member": "astra_arena_neutral.png",
+          "format": "PNG",
+          "width": 864,
+          "height": 1152,
+          "mode": "RGBA",
+          "repository": "StuGRua/ai-game-arena-assets",
+          "path": "astra-live2d-v1/astra_arena_neutral.png",
+          "archiveFilename": "astra-live2d-v1-6png.zip"
+        }
+      ]
+    },
+    {
+      "id": "astra-arena-speaking",
+      "label": "Astra · 发言",
+      "universeId": "astra",
+      "characterId": "gpt",
+      "kind": "expressions",
+      "variant": "speaking",
+      "transparent": true,
+      "width": 864,
+      "height": 1152,
+      "rights": {
+        "status": "cc-by-nc-sa-4.0",
+        "scope": "本项目创作或改编部分",
+        "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/4.0/"
+      },
+      "originals": [
+        {
+          "filename": "astra_arena_speaking.png",
+          "bytes": 1490483,
+          "sha256": "139b8fa82d1f48c29301466670393ac54ddcaf131344bd101dd4636f28aeeb17",
+          "member": "astra_arena_speaking.png",
+          "format": "PNG",
+          "width": 864,
+          "height": 1152,
+          "mode": "RGBA",
+          "repository": "StuGRua/ai-game-arena-assets",
+          "path": "astra-live2d-v1/astra_arena_speaking.png",
+          "archiveFilename": "astra-live2d-v1-6png.zip"
+        }
+      ]
+    },
+    {
+      "id": "astra-arena-smile",
+      "label": "Astra · 微笑",
+      "universeId": "astra",
+      "characterId": "gpt",
+      "kind": "expressions",
+      "variant": "smile",
+      "transparent": true,
+      "width": 864,
+      "height": 1152,
+      "rights": {
+        "status": "cc-by-nc-sa-4.0",
+        "scope": "本项目创作或改编部分",
+        "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/4.0/"
+      },
+      "originals": [
+        {
+          "filename": "astra_arena_smile.png",
+          "bytes": 1488689,
+          "sha256": "6ad77c5e8e5de43af54ab9be3b079ddca0749f1de1d2d18be71b37141ebfbc64",
+          "member": "astra_arena_smile.png",
+          "format": "PNG",
+          "width": 864,
+          "height": 1152,
+          "mode": "RGBA",
+          "repository": "StuGRua/ai-game-arena-assets",
+          "path": "astra-live2d-v1/astra_arena_smile.png",
+          "archiveFilename": "astra-live2d-v1-6png.zip"
+        }
+      ]
+    },
+    {
+      "id": "astra-arena-wink",
+      "label": "Astra · 俏皮Wink",
+      "universeId": "astra",
+      "characterId": "gpt",
+      "kind": "expressions",
+      "variant": "wink",
+      "transparent": true,
+      "width": 864,
+      "height": 1152,
+      "rights": {
+        "status": "cc-by-nc-sa-4.0",
+        "scope": "本项目创作或改编部分",
+        "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/4.0/"
+      },
+      "originals": [
+        {
+          "filename": "astra_arena_wink.png",
+          "bytes": 1488379,
+          "sha256": "75eac602403b9e0b0b47e29940151b380bea012b1be8864b5623dd37d49c7034",
+          "member": "astra_arena_wink.png",
+          "format": "PNG",
+          "width": 864,
+          "height": 1152,
+          "mode": "RGBA",
+          "repository": "StuGRua/ai-game-arena-assets",
+          "path": "astra-live2d-v1/astra_arena_wink.png",
+          "archiveFilename": "astra-live2d-v1-6png.zip"
+        }
+      ]
+    },
+    {
+      "id": "astra-arena-serious",
+      "label": "Astra · 严肃",
+      "universeId": "astra",
+      "characterId": "gpt",
+      "kind": "expressions",
+      "variant": "serious",
+      "transparent": true,
+      "width": 864,
+      "height": 1152,
+      "rights": {
+        "status": "cc-by-nc-sa-4.0",
+        "scope": "本项目创作或改编部分",
+        "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/4.0/"
+      },
+      "originals": [
+        {
+          "filename": "astra_arena_serious.png",
+          "bytes": 1487249,
+          "sha256": "c97f4e90fdfe8cfa692fa6d1d8103a0c543cda4118fe36bf9f6e9acc5ea79269",
+          "member": "astra_arena_serious.png",
+          "format": "PNG",
+          "width": 864,
+          "height": 1152,
+          "mode": "RGBA",
+          "repository": "StuGRua/ai-game-arena-assets",
+          "path": "astra-live2d-v1/astra_arena_serious.png",
+          "archiveFilename": "astra-live2d-v1-6png.zip"
+        }
+      ]
+    },
+    {
+      "id": "astra-arena-surprised",
+      "label": "Astra · 惊讶",
+      "universeId": "astra",
+      "characterId": "gpt",
+      "kind": "expressions",
+      "variant": "surprised",
+      "transparent": true,
+      "width": 864,
+      "height": 1152,
+      "rights": {
+        "status": "cc-by-nc-sa-4.0",
+        "scope": "本项目创作或改编部分",
+        "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/4.0/"
+      },
+      "originals": [
+        {
+          "filename": "astra_arena_surprised.png",
+          "bytes": 1489448,
+          "sha256": "03f4b7ea214f8b1dd4f0a74d7e14ea8538eb87c0280e083c28d550c0a92a8f17",
+          "member": "astra_arena_surprised.png",
+          "format": "PNG",
+          "width": 864,
+          "height": 1152,
+          "mode": "RGBA",
+          "repository": "StuGRua/ai-game-arena-assets",
+          "path": "astra-live2d-v1/astra_arena_surprised.png",
+          "archiveFilename": "astra-live2d-v1-6png.zip"
         }
       ]
     }
